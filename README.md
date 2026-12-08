@@ -115,7 +115,7 @@ public class Vijay extends Developer {
 
 | | Achievement | Details |
 |---|---|---|
-| 🎓 | B.E. Computer Science | CGPA: 7.5 / 10 — Priyadarshini Engineering College (2021–2025) |
+| 🎓 | B.E. Computer Science | CGPA: 7.6 / 10 — Priyadarshini Engineering College (2021–2025) |
 | 📜 | Full Stack Training | Completed Java Full Stack Development program — KodNest, Bangalore |
 | 🔗 | URL Shortener | Built SmartLink with custom Base62 encoding and click analytics |
 | 💳 | Payment Integration | Integrated Razorpay payment gateway in SalesSavvy |
@@ -131,7 +131,7 @@ public class Vijay extends Developer {
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| 🎓 B.E. Computer Science & Engineering | Priyadarshini Engineering College, Vaniyambadi | 2021 – 2025 | **CGPA: 7.5** |
+| 🎓 B.E. Computer Science & Engineering | Priyadarshini Engineering College, Vaniyambadi | 2021 – 2025 | **CGPA: 7.6** |
 | 📘 Higher Secondary (12th) | Seventh Day Adventist Matric Hr. Sec. School, Gudiyatham | 2021 | **85%** |
 | 📗 SSLC (10th) | Seventh Day Adventist Matric Hr. Sec. School, Gudiyatham | 2019 | **79%** |
 
